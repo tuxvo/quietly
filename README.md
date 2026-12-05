@@ -9,6 +9,8 @@ helper for when they message you, a private journal, a safety plan and a list of
 It's plain HTML, CSS and JavaScript, with the guide written as JSON. No server, no database, no accounts. The whole site is one file that
 any free host can serve.
 
+https://quietly.arlokatyal.workers.dev/
+
 ## Use it
 
 Open `dist/index.html` in a browser. That one file is the whole site: styles, scripts, guide text and icon.
