@@ -1,0 +1,375 @@
+{
+  "id": "friend",
+  "label": "A friend",
+  "blurb": "A current or former close friend.",
+  "intro": {
+    "title": "Stepping away from a friend",
+    "body": [
+      "Friend breakups are real breakups, and there’s usually less language and less support for them. Plenty of people feel awkward even admitting how much it hurts.",
+      "This path helps you work out what you want, how to do it, and how to deal with the group, the guilt and the loneliness afterwards."
+    ]
+  },
+  "questions": [
+    {
+      "id": "shared",
+      "type": "multi",
+      "title": "What is still tied together?",
+      "help": "Pick any that apply. It changes which steps you see.",
+      "options": [
+        {
+          "id": "circle",
+          "label": "We share a friend group or community"
+        },
+        {
+          "id": "work",
+          "label": "We work or study together"
+        },
+        {
+          "id": "housing",
+          "label": "We live together or share a space"
+        },
+        {
+          "id": "money",
+          "label": "One of us owes the other money, or has the other’s things"
+        }
+      ]
+    }
+  ],
+  "expect": [
+    {
+      "title": "It can hurt as much as a romantic breakup",
+      "body": "Grief over a friendship is real. You’re not overreacting."
+    },
+    {
+      "title": "They may not take it well",
+      "body": "Some people respond with hurt, anger or promises to change. You can be kind and still stick to your decision."
+    },
+    {
+      "title": "Mutual friends may feel caught in the middle",
+      "body": "Not everyone will handle it well. Try not to make anyone choose."
+    },
+    {
+      "title": "Guilt and second thoughts",
+      "body": "Choosing your own wellbeing isn’t selfish. Second thoughts don’t cancel your reasons."
+    },
+    {
+      "title": "Loneliness",
+      "body": "Missing someone isn’t an instruction to go back. It’s a sign to look after yourself and your other connections."
+    }
+  ],
+  "steps": [
+    {
+      "id": "fr-safety",
+      "phase": "prepare",
+      "title": "If this friend is controlling or threatening",
+      "summary": "A calm, honest talk isn’t always safe. Pick the method that protects you first.",
+      "how": [
+        "Skip the face-to-face conversation. A short written message, or simply stepping back, is safer.",
+        "Keep a copy of anything you send and anything they send back.",
+        "Tell someone you trust. Avoid shared spaces, and keep your accounts and location private.",
+        "Use the Safety tab, and if you feel in danger, call your local emergency number."
+      ],
+      "tool": "safety",
+      "requires": [
+        "safety"
+      ],
+      "src": [
+        "sp-friend",
+        "cc-grayrock"
+      ]
+    },
+    {
+      "id": "fr-type",
+      "phase": "prepare",
+      "title": "Work out whether it’s a drift or a rift",
+      "summary": "A drift is when nothing bad happened and you’ve grown apart. A rift is when a specific hurt did the damage. What you do next depends on which one it is.",
+      "how": [
+        "Write about how you feel afterwards: drained, resentful or lighter?",
+        "Look at the pattern. One bad stretch, or a long habit?",
+        "Talk to a friend you trust. They may spot things you’ve missed.",
+        "Decide what you actually want: a break, seeing them less, or ending it."
+      ],
+      "tool": "journal",
+      "requires": [
+        "stage_deciding"
+      ],
+      "src": [
+        "sp-friend"
+      ]
+    },
+    {
+      "id": "fr-method",
+      "phase": "prepare",
+      "title": "Choose how you’ll do it",
+      "summary": "There are a few honest ways. Pick the one that fits the person and the situation.",
+      "how": [
+        "A direct conversation, in person somewhere neutral with few distractions, gives the most closure.",
+        "A short written message is better if emotions are running high or you’re afraid of how they’ll react. Keep it brief and keep a copy.",
+        "Fading out slowly is gentler, but leaves them without closure.",
+        "Ghosting gives the least closure and can be confusing and hurtful. It can be justified if they’re toxic or unsafe."
+      ],
+      "src": [
+        "sp-friend"
+      ]
+    },
+    {
+      "id": "fr-circle",
+      "phase": "prepare",
+      "title": "Deal with the friend group",
+      "summary": "Don’t make mutual friends pick sides.",
+      "how": [
+        "Don’t badmouth them to the group. It usually finds its way back.",
+        "Keep one-on-one time with the friends who matter to you.",
+        "Mute group chats instead of making a scene.",
+        "Skip events they’ll be at for a while, or go for a short time with a buddy.",
+        "Some friendships may cool. That’s okay."
+      ],
+      "scripts": [
+        {
+          "label": "To a mutual friend",
+          "text": "I’m taking some distance from them. I don’t want to put you in the middle, so I won’t ask you to take sides. I’d like us to keep seeing each other."
+        }
+      ],
+      "requires": [
+        "circle"
+      ],
+      "src": [
+        "sp-friend"
+      ]
+    },
+    {
+      "id": "fr-stuff",
+      "phase": "prepare",
+      "title": "Settle borrowed things and money once",
+      "summary": "Debts and belongings are a common reason a break doesn’t stay broken.",
+      "how": [
+        "List what each of you has of the other’s.",
+        "Return things through a third party or a drop-off, at an agreed time, in writing.",
+        "For money, agree a clear plan in writing or decide to let it go.",
+        "Keep it short and written. Don’t use it as an excuse to chat."
+      ],
+      "requires": [
+        "money"
+      ],
+      "src": []
+    },
+    {
+      "id": "fr-housing",
+      "phase": "prepare",
+      "title": "If you share a home",
+      "summary": "You can’t avoid each other completely, so set simple rules for the space.",
+      "how": [
+        "Agree to keep talk to practical things, in writing where possible.",
+        "Set quiet hours and a schedule for shared spaces.",
+        "Check your lease: subletting, moving out, or a community mediation service.",
+        "Pick a realistic move date and start planning."
+      ],
+      "requires": [
+        "housing"
+      ],
+      "src": []
+    },
+    {
+      "id": "fr-work",
+      "phase": "prepare",
+      "title": "If you work or study together",
+      "summary": "Professional only: polite, brief and about the work.",
+      "how": [
+        "Keep contact to work topics and work channels.",
+        "Be courteous, skip the personal chat, and avoid being alone with them if you’re uneasy.",
+        "If it becomes harassment, document it and tell a manager or HR."
+      ],
+      "scripts": [
+        {
+          "label": "Keeping it professional",
+          "text": "Happy to work on this together. I’d rather keep us to work topics."
+        }
+      ],
+      "requires": [
+        "work"
+      ],
+      "src": [
+        "pw-nocontact"
+      ]
+    },
+    {
+      "id": "fr-say",
+      "phase": "break",
+      "title": "Say it clearly and kindly",
+      "summary": "A kind, clear message is easier to stick to than a vague one.",
+      "how": [
+        "Start with what you valued, then say the problem.",
+        "Use “I” statements and be specific. Describe your experience, not their flaws.",
+        "Skip “it’s not you, it’s me”. It can sound dismissive.",
+        "Say plainly what you want: less contact, a break or an end.",
+        "Finish kindly, and don’t promise more than you mean."
+      ],
+      "scripts": [
+        {
+          "label": "Starting a direct conversation",
+          "text": "I value our friendship, and that’s why I want to be honest. I’ve noticed I often feel drained after we spend time together, and I need to step back."
+        },
+        {
+          "label": "A written message",
+          "text": "I’ve thought about this a lot. I’m going to step back from our friendship. I’m grateful for the good times and I wish you well. I won’t be replying to messages for now."
+        },
+        {
+          "label": "A clean break",
+          "text": "I’ve decided to end our friendship. I’m not looking to argue about it. I wish you all the best."
+        }
+      ],
+      "src": [
+        "sp-friend"
+      ]
+    },
+    {
+      "id": "fr-response",
+      "phase": "break",
+      "title": "Handle their reaction",
+      "summary": "You can be compassionate and still not change your mind.",
+      "how": [
+        "Let them talk without interrupting, and acknowledge their feelings without agreeing.",
+        "If they promise to change, ask whether it addresses the real issue, and whether you believe it.",
+        "Calmly repeat your decision. You don’t have to win the argument.",
+        "You can end the conversation any time."
+      ],
+      "scripts": [
+        {
+          "label": "When they promise to change",
+          "text": "I appreciate you saying that. Ultimately, I need space, and my decision stays the same."
+        }
+      ],
+      "src": [
+        "sp-friend"
+      ]
+    },
+    {
+      "id": "fr-socials",
+      "phase": "break",
+      "title": "Sort out social media",
+      "summary": "Keep it quiet and private.",
+      "how": [
+        "Mute or unfollow if you honestly won’t look. Block if you will.",
+        "Don’t post vague or pointed things about them, and don’t reply to theirs.",
+        "Check who can see your posts and what you’re tagged in.",
+        "If they harass you, screenshot it before you block."
+      ],
+      "src": [
+        "pt-14ways",
+        "ts-digital"
+      ]
+    },
+    {
+      "id": "fr-reach",
+      "phase": "hold",
+      "title": "When they reach out",
+      "summary": "A friend may try an apology, a nudge through other people or guilt. Go by a plan, not a feeling.",
+      "how": [
+        "If you’re not ready, not replying is fine.",
+        "If you reply, use one calm sentence that repeats your decision.",
+        "Watch whether they’re dealing with the real issue or just want things back to normal.",
+        "Log the contact."
+      ],
+      "scripts": [
+        {
+          "label": "A short reply",
+          "text": "Thanks for reaching out. I meant what I said, and I’m not ready for contact."
+        }
+      ],
+      "tool": "contact",
+      "src": [
+        "sp-friend",
+        "cc-hoover"
+      ]
+    },
+    {
+      "id": "fr-guilt",
+      "phase": "hold",
+      "title": "Don’t let guilt pull you back",
+      "summary": "Looking after yourself isn’t selfish.",
+      "how": [
+        "Name it: “this is guilt, not new information.”",
+        "Read your reasons.",
+        "Don’t let pressure or manipulation drag you back.",
+        "Talk it through with someone on your side."
+      ],
+      "tool": "reasons",
+      "src": [
+        "sp-friend"
+      ]
+    },
+    {
+      "id": "fr-retaliation",
+      "phase": "hold",
+      "title": "If they gossip or retaliate",
+      "summary": "Some people lash out. Stay out of it.",
+      "how": [
+        "Don’t defend yourself publicly or hit back. Rumors usually fade faster if you don’t feed them.",
+        "Screenshot harassment and keep a record.",
+        "Tell a couple of people you trust what’s going on so you’re not carrying it alone.",
+        "If there are threats or you fear for your safety, use the Safety tab and report it."
+      ],
+      "src": [
+        "sp-friend",
+        "cc-hoover"
+      ]
+    },
+    {
+      "id": "fr-lonely",
+      "phase": "hold",
+      "title": "Look after the loneliness",
+      "summary": "Missing a friend is normal. It doesn’t mean you should go back.",
+      "how": [
+        "Plan some social time each week, even something small.",
+        "Reconnect with people you’ve drifted from.",
+        "Join something regular: a class, a group, a team.",
+        "Lean on your backup person for the moments you feel the pull."
+      ],
+      "src": [
+        "pt-14ways"
+      ]
+    },
+    {
+      "id": "fr-grief",
+      "phase": "rebuild",
+      "title": "Allow the grief",
+      "summary": "Losing a friendship deserves the same kindness as any other loss.",
+      "how": [
+        "Don’t brush it off because “it’s just a friend”.",
+        "Write about what the friendship gave you and what it cost.",
+        "Let yourself be sad without letting the sadness make decisions."
+      ],
+      "src": [
+        "gt-5steps"
+      ]
+    },
+    {
+      "id": "fr-door",
+      "phase": "rebuild",
+      "title": "Decide whether the door stays open",
+      "summary": "Both are fine. Just be honest about which one.",
+      "how": [
+        "To leave it open, pick a time to reassess, like a year, and don’t keep checking before then.",
+        "To close it, say so clearly and respectfully.",
+        "Remember the old problems may come back. You may need to end it again."
+      ],
+      "src": [
+        "sp-friend"
+      ]
+    },
+    {
+      "id": "fr-patterns",
+      "phase": "rebuild",
+      "title": "Decide what you want from friendships",
+      "summary": "Use what you learned to choose better, not to withdraw.",
+      "how": [
+        "Write down what a good friend does and what you want to do differently.",
+        "Watch for early signs: one-sided effort, put-downs, pressure, secrecy.",
+        "Put your energy into friendships that feel two-way."
+      ],
+      "src": [
+        "gt-5steps"
+      ]
+    }
+  ]
+}
