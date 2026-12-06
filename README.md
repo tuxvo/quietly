@@ -9,7 +9,7 @@ helper for when they message you, a private journal, a safety plan and a list of
 It's plain HTML, CSS and JavaScript, with the guide written as JSON. No server, no database, no accounts. The whole site is one file that
 any free host can serve.
 
-https://quietly.arlokatyal.workers.dev/
+https://quietly.tuxvo.workers.dev/
 
 ## Use it
 
